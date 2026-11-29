@@ -1,8 +1,8 @@
 {
-  "timestamp": "20261129_113122",
+  "timestamp": "20261129_195648",
   "produtos": {
     "1349": {
-      "estoque": 1,
+      "estoque": 4,
       "valor": 14.89
     },
     "1541": {
@@ -18,7 +18,7 @@
       "valor": 15.69
     },
     "1370": {
-      "estoque": 4,
+      "estoque": 3,
       "valor": 8.99
     },
     "1574": {
@@ -40,10 +40,6 @@
     "1593": {
       "estoque": 6,
       "valor": 3.79
-    },
-    "1716": {
-      "estoque": 2,
-      "valor": 7.99
     },
     "1307": {
       "estoque": 2,
@@ -69,10 +65,6 @@
       "estoque": 4,
       "valor": 12.99
     },
-    "1320": {
-      "estoque": 5,
-      "valor": 6.49
-    },
     "83": {
       "estoque": 1,
       "valor": 6.49
@@ -84,10 +76,6 @@
     "1747": {
       "estoque": 4,
       "valor": 6.29
-    },
-    "1790": {
-      "estoque": 1,
-      "valor": 10.99
     },
     "1374": {
       "estoque": 2,
@@ -130,7 +118,7 @@
       "valor": 7.49
     },
     "1516": {
-      "estoque": 1,
+      "estoque": 2,
       "valor": 7.49
     },
     "1539": {
@@ -142,15 +130,27 @@
       "valor": 7.49
     },
     "1514": {
-      "estoque": 1,
+      "estoque": 3,
       "valor": 7.49
     },
     "1733": {
-      "estoque": 5,
+      "estoque": 7,
       "valor": 7.49
     },
+    "1843": {
+      "estoque": 5,
+      "valor": 3.99
+    },
+    "1844": {
+      "estoque": 5,
+      "valor": 3.99
+    },
+    "1845": {
+      "estoque": 5,
+      "valor": 3.99
+    },
     "1538": {
-      "estoque": 3,
+      "estoque": 5,
       "valor": 7.49
     },
     "281": {
@@ -194,7 +194,7 @@
       "valor": 29.99
     },
     "1815": {
-      "estoque": 2,
+      "estoque": 1,
       "valor": 15.99
     },
     "1375": {
@@ -210,19 +210,19 @@
       "valor": 15.99
     },
     "228": {
-      "estoque": 4,
+      "estoque": 9,
       "valor": 3.29
     },
     "1704": {
-      "estoque": 5,
+      "estoque": 7,
       "valor": 8.99
     },
     "1499": {
-      "estoque": 1,
+      "estoque": 2,
       "valor": 5.29
     },
     "90": {
-      "estoque": 2,
+      "estoque": 3,
       "valor": 5.29
     },
     "1525": {
@@ -230,12 +230,16 @@
       "valor": 5.29
     },
     "1318": {
-      "estoque": 4,
+      "estoque": 5,
       "valor": 5.49
     },
     "89": {
       "estoque": 3,
       "valor": 4.99
+    },
+    "1575": {
+      "estoque": 2,
+      "valor": 5.99
     },
     "1413": {
       "estoque": 3,
@@ -254,11 +258,11 @@
       "valor": 13.99
     },
     "1510": {
-      "estoque": 4,
+      "estoque": 2,
       "valor": 20.99
     },
     "1789": {
-      "estoque": 3,
+      "estoque": 4,
       "valor": 19.99
     },
     "1629": {
@@ -322,7 +326,7 @@
       "valor": 5.99
     },
     "1796": {
-      "estoque": 1,
+      "estoque": 17,
       "valor": 6.49
     },
     "1395": {
@@ -334,7 +338,7 @@
       "valor": 11.99
     },
     "1511": {
-      "estoque": 2,
+      "estoque": 18,
       "valor": 4.69
     },
     "1397": {
@@ -366,7 +370,7 @@
       "valor": 11.99
     },
     "13": {
-      "estoque": 16,
+      "estoque": 19,
       "valor": 6.79
     },
     "1458": {
@@ -390,7 +394,7 @@
       "valor": 11.99
     },
     "1465": {
-      "estoque": 18,
+      "estoque": 20,
       "valor": 6.79
     },
     "1589": {
@@ -425,9 +429,9 @@
       "estoque": 4,
       "valor": 35.49
     },
-    "1445": {
+    "277": {
       "estoque": 1,
-      "valor": 10.59
+      "valor": 4.49
     },
     "1306": {
       "estoque": 4,
@@ -458,7 +462,7 @@
       "valor": 5.49
     },
     "204": {
-      "estoque": 3,
+      "estoque": 5,
       "valor": 14.89
     },
     "1470": {
@@ -466,20 +470,16 @@
       "valor": 15.99
     },
     "48": {
-      "estoque": 5,
+      "estoque": 6,
       "valor": 11.99
     },
     "205": {
-      "estoque": 3,
+      "estoque": 5,
       "valor": 14.89
     },
     "1587": {
       "estoque": 2,
       "valor": 15.99
-    },
-    "67": {
-      "estoque": 1,
-      "valor": 11.99
     },
     "1467": {
       "estoque": 5,
@@ -490,7 +490,7 @@
       "valor": 23.99
     },
     "264": {
-      "estoque": 8,
+      "estoque": 4,
       "valor": 5.39
     },
     "1550": {
@@ -498,16 +498,28 @@
       "valor": 8.39
     },
     "268": {
-      "estoque": 3,
+      "estoque": 2,
       "valor": 5.49
     },
-    "1626": {
+    "1828": {
       "estoque": 2,
+      "valor": 44.99
+    },
+    "1827": {
+      "estoque": 2,
+      "valor": 44.99
+    },
+    "1626": {
+      "estoque": 4,
       "valor": 5.89
     },
     "1364": {
       "estoque": 4,
       "valor": 4.99
+    },
+    "1334": {
+      "estoque": 3,
+      "valor": 11.89
     },
     "1372": {
       "estoque": 4,
@@ -522,16 +534,8 @@
       "valor": 2.99
     },
     "1623": {
-      "estoque": 3,
-      "valor": 7.99
-    },
-    "1758": {
-      "estoque": 2,
-      "valor": 14.99
-    },
-    "1600": {
       "estoque": 4,
-      "valor": 15.99
+      "valor": 7.99
     },
     "1558": {
       "estoque": 4,
@@ -549,16 +553,20 @@
       "estoque": 4,
       "valor": 2.39
     },
+    "1846": {
+      "estoque": 1,
+      "valor": 24.99
+    },
     "1561": {
       "estoque": 2,
       "valor": 34.99
     },
     "68": {
-      "estoque": 2,
+      "estoque": 3,
       "valor": 8.99
     },
     "69": {
-      "estoque": 1,
+      "estoque": 3,
       "valor": 8.99
     },
     "70": {
@@ -598,8 +606,12 @@
       "valor": 3.09
     },
     "213": {
-      "estoque": 3,
+      "estoque": 8,
       "valor": 7.99
+    },
+    "1838": {
+      "estoque": 6,
+      "valor": 6.99
     },
     "44": {
       "estoque": 2,
@@ -612,6 +624,10 @@
     "3": {
       "estoque": 13,
       "valor": 2.99
+    },
+    "1835": {
+      "estoque": 7,
+      "valor": 5.79
     },
     "1418": {
       "estoque": 20,
@@ -637,14 +653,6 @@
       "estoque": 2,
       "valor": 5.99
     },
-    "1597": {
-      "estoque": 3,
-      "valor": 14.99
-    },
-    "1708": {
-      "estoque": 2,
-      "valor": 14.98
-    },
     "1534": {
       "estoque": 1,
       "valor": 16.49
@@ -654,12 +662,12 @@
       "valor": 7.99
     },
     "1411": {
-      "estoque": 1,
+      "estoque": 3,
       "valor": 7.29
     },
-    "53": {
-      "estoque": 1,
-      "valor": 7.99
+    "1807": {
+      "estoque": 4,
+      "valor": 8.49
     },
     "1402": {
       "estoque": 8,
@@ -678,24 +686,24 @@
       "valor": 7.99
     },
     "1773": {
-      "estoque": 2,
+      "estoque": 3,
+      "valor": 7.99
+    },
+    "1779": {
+      "estoque": 1,
       "valor": 7.99
     },
     "1774": {
-      "estoque": 1,
+      "estoque": 2,
       "valor": 7.99
     },
     "1780": {
-      "estoque": 1,
+      "estoque": 2,
       "valor": 7.99
     },
     "1741": {
       "estoque": 4,
       "valor": 6.99
-    },
-    "1675": {
-      "estoque": 1,
-      "valor": 4.19
     },
     "1620": {
       "estoque": 4,
@@ -714,7 +722,7 @@
       "valor": 7.49
     },
     "1637": {
-      "estoque": 1,
+      "estoque": 4,
       "valor": 5.19
     },
     "265": {
@@ -738,7 +746,7 @@
       "valor": 9.89
     },
     "132": {
-      "estoque": 27,
+      "estoque": 25,
       "valor": 1.59
     },
     "267": {
@@ -762,7 +770,7 @@
       "valor": 10.29
     },
     "1366": {
-      "estoque": 4,
+      "estoque": 3,
       "valor": 6.79
     },
     "1308": {
@@ -802,12 +810,8 @@
       "valor": 2.49
     },
     "1732": {
-      "estoque": 1,
+      "estoque": 49,
       "valor": 1.49
-    },
-    "1777": {
-      "estoque": 1,
-      "valor": 21.99
     },
     "1778": {
       "estoque": 2,
@@ -829,20 +833,12 @@
       "estoque": 4,
       "valor": 3.99
     },
-    "1446": {
-      "estoque": 1,
-      "valor": 11.99
-    },
     "1830": {
       "estoque": 2,
       "valor": 11.79
     },
     "1829": {
       "estoque": 3,
-      "valor": 9.99
-    },
-    "1772": {
-      "estoque": 2,
       "valor": 9.99
     },
     "1562": {
@@ -853,24 +849,32 @@
       "estoque": 2,
       "valor": 6.99
     },
+    "1420": {
+      "estoque": 15,
+      "valor": 13.99
+    },
     "55": {
       "estoque": 9,
       "valor": 5.79
     },
+    "1464": {
+      "estoque": 9,
+      "valor": 13.99
+    },
     "190": {
-      "estoque": 2,
+      "estoque": 10,
+      "valor": 5.79
+    },
+    "103": {
+      "estoque": 9,
       "valor": 5.79
     },
     "1385": {
-      "estoque": 2,
+      "estoque": 6,
       "valor": 13.99
     },
-    "1407": {
-      "estoque": 1,
-      "valor": 5.79
-    },
     "100": {
-      "estoque": 6,
+      "estoque": 9,
       "valor": 5.79
     },
     "1406": {
@@ -881,16 +885,12 @@
       "estoque": 4,
       "valor": 18.29
     },
-    "1788": {
-      "estoque": 1,
-      "valor": 10.59
-    },
     "1486": {
-      "estoque": 6,
+      "estoque": 5,
       "valor": 14.99
     },
     "1352": {
-      "estoque": 3,
+      "estoque": 6,
       "valor": 13.99
     },
     "1401": {
@@ -898,7 +898,7 @@
       "valor": 3.89
     },
     "1350": {
-      "estoque": 6,
+      "estoque": 4,
       "valor": 7.59
     },
     "1351": {
@@ -910,23 +910,23 @@
       "valor": 5.89
     },
     "1452": {
-      "estoque": 2,
-      "valor": 4.29
-    },
-    "1634": {
       "estoque": 1,
       "valor": 4.29
     },
+    "1634": {
+      "estoque": 2,
+      "valor": 4.29
+    },
     "1786": {
-      "estoque": 6,
+      "estoque": 4,
       "valor": 5.99
     },
     "1725": {
-      "estoque": 2,
+      "estoque": 4,
       "valor": 5.99
     },
     "165": {
-      "estoque": 5,
+      "estoque": 3,
       "valor": 3.99
     },
     "1512": {
@@ -998,7 +998,7 @@
       "valor": 16.49
     },
     "1700": {
-      "estoque": 1,
+      "estoque": 2,
       "valor": 13.99
     },
     "1331": {
@@ -1045,6 +1045,14 @@
       "estoque": 3,
       "valor": 5.49
     },
+    "1698": {
+      "estoque": 3,
+      "valor": 39.99
+    },
+    "1388": {
+      "estoque": 2,
+      "valor": 39.99
+    },
     "1390": {
       "estoque": 2,
       "valor": 46.99
@@ -1054,7 +1062,7 @@
       "valor": 9.69
     },
     "1348": {
-      "estoque": 2,
+      "estoque": 3,
       "valor": 3.89
     },
     "1503": {
