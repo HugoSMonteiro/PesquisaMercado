@@ -1,5 +1,5 @@
 {
-  "timestamp": "20261227_202131",
+  "timestamp": "20261228_003502",
   "produtos": {
     "1349": {
       "estoque": 4,
@@ -198,7 +198,7 @@
       "valor": 15.99
     },
     "228": {
-      "estoque": 3,
+      "estoque": 6,
       "valor": 3.29
     },
     "1499": {
@@ -322,19 +322,19 @@
       "valor": 12.49
     },
     "1688": {
-      "estoque": 5,
+      "estoque": 3,
       "valor": 6.79
     },
     "1796": {
-      "estoque": 8,
+      "estoque": 28,
       "valor": 7.29
     },
     "1720": {
-      "estoque": 9,
+      "estoque": 7,
       "valor": 7.79
     },
     "1397": {
-      "estoque": 19,
+      "estoque": 1,
       "valor": 6.29
     },
     "1357": {
@@ -638,11 +638,11 @@
       "valor": 3.29
     },
     "1418": {
-      "estoque": 14,
+      "estoque": 13,
       "valor": 6.99
     },
     "1569": {
-      "estoque": 4,
+      "estoque": 3,
       "valor": 17.99
     },
     "1323": {
@@ -773,10 +773,6 @@
       "estoque": 2,
       "valor": 26.79
     },
-    "1754": {
-      "estoque": 1,
-      "valor": 15.49
-    },
     "1767": {
       "estoque": 1,
       "valor": 8.99
@@ -857,6 +853,10 @@
       "estoque": 2,
       "valor": 10.99
     },
+    "1444": {
+      "estoque": 3,
+      "valor": 10.99
+    },
     "1849": {
       "estoque": 2,
       "valor": 8.49
@@ -866,7 +866,7 @@
       "valor": 8.49
     },
     "1420": {
-      "estoque": 3,
+      "estoque": 1,
       "valor": 14.99
     },
     "55": {
@@ -886,11 +886,11 @@
       "valor": 5.79
     },
     "1385": {
-      "estoque": 4,
+      "estoque": 3,
       "valor": 14.99
     },
     "75": {
-      "estoque": 4,
+      "estoque": 6,
       "valor": 13.99
     },
     "100": {
@@ -958,7 +958,7 @@
       "valor": 5.99
     },
     "1725": {
-      "estoque": 4,
+      "estoque": 2,
       "valor": 5.99
     },
     "165": {
@@ -1054,7 +1054,7 @@
       "valor": 21.29
     },
     "1700": {
-      "estoque": 2,
+      "estoque": 1,
       "valor": 13.99
     },
     "1667": {
@@ -1118,7 +1118,7 @@
       "valor": 3.89
     },
     "1602": {
-      "estoque": 1,
+      "estoque": 2,
       "valor": 12.99
     },
     "220": {
